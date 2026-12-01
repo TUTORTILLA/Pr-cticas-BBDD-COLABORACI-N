@@ -1,4 +1,4 @@
-# Practicas-BBDD-COLABORACIoN
+# Practicas-BBDD-COLABORACION
 ### Aquí haremos las prácticas de BBDD en grupo
 
 
